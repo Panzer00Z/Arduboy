@@ -73,9 +73,9 @@ Both sides of the board are shown: the solder side where the wiring lives, and t
 
 <table>
 <tr>
-<td width="3100%" align="center"><img src="photos/01-solder-side-wiring.jpg" width="93" alt="Solder side of the perfboard held in the hand, showing the jumper wires run to the header row"><br><sub>Solder side of the board</sub></td>
-<td width="3100%" align="center"><img src="photos/02-solder-side-on-the-bench.jpg" width="93" alt="The board's solder side lying on a cutting mat beside a ruler, showing the ADC wiring and the pull-up resistor"><br><sub>Solder side, on the bench</sub></td>
-<td width="3100%" align="center"><img src="photos/04-finished-console-on-the-bench.jpg" width="93" alt="The same console laid flat on a cutting mat next to a ruler for scale"><br><sub>On the bench</sub></td>
+<td width="33%" align="center"><img src="photos/01-solder-side-wiring.jpg" width="280" alt="Solder side of the perfboard held in the hand, showing the jumper wires run to the header row"><br><sub>Solder side of the board</sub></td>
+<td width="33%" align="center"><img src="photos/02-solder-side-on-the-bench.jpg" width="280" alt="The board's solder side lying on a cutting mat beside a ruler, showing the ADC wiring and the pull-up resistor"><br><sub>Solder side, on the bench</sub></td>
+<td width="33%" align="center"><img src="photos/04-finished-console-on-the-bench.jpg" width="280" alt="The same console laid flat on a cutting mat next to a ruler for scale"><br><sub>On the bench</sub></td>
 </tr>
 </table>
 </div>
@@ -109,9 +109,9 @@ Both sides of the board are shown: the solder side where the wiring lives, and t
 
 <table>
 <tr>
-<td width="3100%" align="center"><img src="photos/01-solder-side-wiring.jpg" width="93" alt="Solder side of the perfboard held in the hand, showing the jumper wires run to the header row"><br><sub>Solder side of the board</sub></td>
-<td width="3100%" align="center"><img src="photos/02-solder-side-on-the-bench.jpg" width="93" alt="The board's solder side lying on a cutting mat beside a ruler, showing the ADC wiring and the pull-up resistor"><br><sub>Solder side, on the bench</sub></td>
-<td width="3100%" align="center"><img src="photos/04-finished-console-on-the-bench.jpg" width="93" alt="The same console laid flat on a cutting mat next to a ruler for scale"><br><sub>On the bench</sub></td>
+<td width="33%" align="center"><img src="photos/01-solder-side-wiring.jpg" width="280" alt="Solder side of the perfboard held in the hand, showing the jumper wires run to the header row"><br><sub>Solder side of the board</sub></td>
+<td width="33%" align="center"><img src="photos/02-solder-side-on-the-bench.jpg" width="280" alt="The board's solder side lying on a cutting mat beside a ruler, showing the ADC wiring and the pull-up resistor"><br><sub>Solder side, on the bench</sub></td>
+<td width="33%" align="center"><img src="photos/04-finished-console-on-the-bench.jpg" width="280" alt="The same console laid flat on a cutting mat next to a ruler for scale"><br><sub>On the bench</sub></td>
 </tr>
 </table>
 </div>
