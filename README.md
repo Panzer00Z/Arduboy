@@ -84,7 +84,7 @@ Both sides of the board are shown: the solder side where the wiring lives, and t
 
 ### Results
 
-**What worked**
+**What went well**
 
 - The perfboard approach made the whole build in one evening, with no fab turnaround.
 - The Pro Micro dropped straight into the board with its bootloader already on it, which removed the one step that usually holds a first build up.
@@ -92,7 +92,7 @@ Both sides of the board are shown: the solder side where the wiring lives, and t
 - The finished unit is genuinely pocketable, which is the whole point of the form factor.
 - The solder side stayed legible, so any joint could be checked and reworked.
 
-**What did not work**
+**What went wrong**
 
 - The first button grid layout did not leave room for the display ribbon to reach its header.
 - Wire routing on the solder side had to be redone once the button positions moved.
