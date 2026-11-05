@@ -4,7 +4,7 @@
 
 **A pocket-sized handheld game console built from scratch on a perfboard.**
 
-<p><img src="https://img.shields.io/badge/Complete%20-%20working%20and%20playable-1a7f37" alt="Complete - working and playable" height="20"> &nbsp; <img src="https://img.shields.io/badge/Little%20Project-0969da" alt="Little Project" height="20"></p>
+<p><img src="https://img.shields.io/badge/Complete%20-%20working%20and%20playable-1a7f37" alt="Complete - working and playable" height="20"></p>
 
 <p><img src="https://img.shields.io/badge/Arduino-0969da" alt="Arduino" height="20"> <img src="https://img.shields.io/badge/ATmega32U4-0969da" alt="ATmega32U4" height="20"> <img src="https://img.shields.io/badge/Perfboard-0969da" alt="Perfboard" height="20"> <img src="https://img.shields.io/badge/OLED-0969da" alt="OLED" height="20"> <img src="https://img.shields.io/badge/Handheld-0969da" alt="Handheld" height="20"></p>
 
@@ -18,7 +18,7 @@
 
 |  |  |
 |---|---|
-| **Category** | Little Project &middot; Handheld games and display |
+| **Focus** | Handheld games and display |
 | **Started** | Date to be confirmed |
 | **Status** | Complete - working and playable |
 | **Core hardware** | Pro Micro (ATmega32U4), 1.3 inch SH1106 OLED, conductive silicone arcade buttons |
