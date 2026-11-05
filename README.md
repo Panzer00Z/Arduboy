@@ -19,7 +19,7 @@
 |  |  |
 |---|---|
 | **Focus** | Handheld games and display |
-| **Started** | Date to be confirmed |
+| **Started** | Not recorded |
 | **Status** | Complete - working and playable |
 | **Core hardware** | Pro Micro (ATmega32U4), 1.3 inch SH1106 OLED, conductive silicone arcade buttons |
 | **Design tools** | Perfboard construction, soldering, Arduino |
