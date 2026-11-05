@@ -22,7 +22,7 @@
 | **Started** | Not recorded |
 | **Status** | Complete - working and playable |
 | **Core hardware** | Pro Micro (ATmega32U4), 1.3 inch SH1106 OLED, conductive silicone arcade buttons |
-| **Design tools** | Perfboard construction, soldering, Arduino |
+| **Design tools** | Arduino, perfboard construction, soldering |
 | **Scope** | Board layout, point-to-point wiring, assembly and firmware |
 
 ## Overview
@@ -66,6 +66,18 @@ The solder side is the part worth photographing, because on a perfboard build th
 | Conductive silicone tact switch | 4-pin G77 footprint, silent tactile | 6 |
 | Perfboard | Single piece, cut to size | 1 |
 | Jumper wire | Point-to-point interconnect | as needed |
+
+### Software and tools
+
+A from-scratch handheld on perfboard: no PCB to lay out, so the tooling is the firmware and the hand work.
+
+| Tool | Category | What it was used for |
+|---|---|---|
+| Arduino | Firmware | The game firmware for the Pro Micro's ATmega32U4 - the display driver, the button matrix scan and the games themselves. |
+| Perfboard layout planning | EDA | Placing the display, the button grid and the microcontroller on the perfboard so the point-to-point wiring stayed readable and the solder side stayed photographable. |
+| Soldering station | Assembly | Point-to-point wiring of the whole board. Sockets were left out deliberately: they add height and cost to a build where the wire is permanent anyway. |
+| USB serial monitor | Test and measurement | Reading the board over USB to confirm it enumerated and the display came up. |
+| Multimeter | Test and measurement | Continuity and supply checks between the wiring changes. |
 
 ### Build and testing
 
