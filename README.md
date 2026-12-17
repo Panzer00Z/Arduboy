@@ -28,7 +28,7 @@
 
 ## Overview
 
-The Arduboy is a tiny handheld games console built around an OLED display and a set of arcade buttons, designed by [Kevin Bates](https://www.arduboy.com/blog/the-arduboy-history) for Arduboy, Inc. It is an open-source project: the hardware design, the Arduboy2 library and the games that run on it all come from the Arduboy team and the wider community. I did not design it. What this repo documents is my own version of it - a from-scratch build on a single piece of perfboard rather than a bought kit or a made PCB, so that the display connection and the button matrix were laid out and point-to-point wired by hand.
+The Arduboy is a tiny handheld games console built around an OLED display and a set of arcade buttons, designed by [Kevin Bates](https://www.arduboy.com/blog/the-arduboy-history) for Arduboy, Inc. It is an open-source project: the hardware design, the Arduboy2 library and the games that run on it all come from the Arduboy team and the wider community. What this repo documents is my own version of it - a from-scratch build on a single piece of perfboard rather than a bought kit or a made PCB, so that the display connection and the button matrix were laid out and point-to-point wired by hand.
 
 The controller is a Pro Micro, an ATmega32U4 development board in the same DIP footprint as an Arduino Pro Mini, which is the standard way the Arduboy community builds a board with the right USB bootloader. The display is a 1.3&nbsp;inch SH1106 OLED on I2C, and the buttons are conductive-silicone tactile switches in a G77 footprint.
 
